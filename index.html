@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick-Fire Math Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="game-container">
+    <h1>Math Game</h1>
+    
+    <div class="operation-selector">
+        <button class="op-btn active" onclick="setOperation('multiply')">× Multiply</button>
+        <button class="op-btn" onclick="setOperation('add')">+ Add</button>
+        <button class="op-btn" onclick="setOperation('subtract')">− Subtract</button>
+        <button class="op-btn" onclick="setOperation('divide')">÷ Divide</button>
+    </div>
+    
+    <div id="question">? × ?</div>
+    <input type="number" id="answer" placeholder="Type answer..." autofocus>
+    <br>
+    <button class="submit-btn" onclick="checkAnswer()">Submit</button>
+    
+    <div id="feedback"></div>
+    <div class="score-board">Current Score: <span id="score">0</span></div>
+    
+    <div class="operation-scores">
+        <div class="op-score">
+            <div class="op-score-label">Multiply</div>
+            <div class="op-score-value"><span id="score-multiply">0</span></div>
+        </div>
+        <div class="op-score">
+            <div class="op-score-label">Add</div>
+            <div class="op-score-value"><span id="score-add">0</span></div>
+        </div>
+        <div class="op-score">
+            <div class="op-score-label">Subtract</div>
+            <div class="op-score-value"><span id="score-subtract">0</span></div>
+        </div>
+        <div class="op-score">
+            <div class="op-score-label">Divide</div>
+            <div class="op-score-value"><span id="score-divide">0</span></div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

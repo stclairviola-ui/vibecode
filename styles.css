@@ -1,0 +1,18 @@
+body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; background-color: #f0f4f8; padding: 20px; }
+.game-container { background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: center; width: 400px; }
+h1 { color: #333; margin: 0 0 1.5rem 0; }
+.operation-selector { display: flex; gap: 10px; margin-bottom: 2rem; justify-content: center; flex-wrap: wrap; }
+.op-btn { background: #ecf0f1; color: #333; border: 2px solid #bdc3c7; padding: 10px 15px; font-size: 1rem; border-radius: 5px; cursor: pointer; transition: all 0.2s; font-weight: bold; }
+.op-btn.active { background: #27ae60; color: white; border-color: #27ae60; }
+.op-btn:hover { border-color: #3498db; }
+#question { font-size: 2.5rem; font-weight: bold; margin: 20px 0; color: #2c3e50; }
+input { width: 85%; padding: 10px; font-size: 1.2rem; border: 2px solid #ddd; border-radius: 5px; margin-bottom: 10px; outline: none; }
+input:focus { border-color: #3498db; }
+.submit-btn { background: #3498db; color: white; border: none; padding: 10px 20px; font-size: 1rem; border-radius: 5px; cursor: pointer; transition: background 0.2s; }
+.submit-btn:hover { background: #2980b9; }
+.score-board { margin-top: 20px; font-weight: bold; color: #7f8c8d; }
+#feedback { height: 20px; margin-top: 10px; font-size: 0.9rem; }
+.operation-scores { margin-top: 15px; font-size: 0.85rem; color: #7f8c8d; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.op-score { background: #ecf0f1; padding: 8px; border-radius: 5px; }
+.op-score-label { font-size: 0.75rem; color: #95a5a6; }
+.op-score-value { font-size: 1.2rem; color: #333; font-weight: bold; }
